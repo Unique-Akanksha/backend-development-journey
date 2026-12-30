@@ -4,7 +4,7 @@ const crypto = require('crypto');
 app.use(express.json());
 const PORT = 3000;
 const data = [];
-
+console.log("Test");
 app.get('/users', (req, res) => {
     res.setHeader('Content-Type', 'application/json');
     res.statusCode = 200;
